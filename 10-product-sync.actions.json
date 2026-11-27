@@ -1,0 +1,49 @@
+{
+  "title": "Product Sync: Spring Launch Planning",
+  "date": "2026-03-12",
+  "attendees": "Layla, Omar, Nadia, Karim, Sofia",
+  "actions": [
+    {
+      "owner": "Omar",
+      "task": "Fix the checkout timeout bug",
+      "due": "Friday"
+    },
+    {
+      "owner": "Nadia",
+      "task": "Publish the updated pricing page",
+      "due": "March 18"
+    },
+    {
+      "owner": "Karim",
+      "task": "Send the beta survey results to the whole team",
+      "due": "Monday"
+    },
+    {
+      "owner": "Sofia",
+      "task": "Draft the launch announcement email",
+      "due": "end of week"
+    },
+    {
+      "owner": "Layla",
+      "task": "Book the review room for next week",
+      "due": ""
+    },
+    {
+      "owner": "Unassigned",
+      "task": "Schedule a follow-up with legal",
+      "due": ""
+    }
+  ],
+  "decisions": [
+    "Launch date moves to April 14 so QA can finish the payment flow",
+    "We will keep the free tier limit at 3 projects"
+  ],
+  "risks": [
+    "Payment provider sandbox is down twice a week, which slows QA",
+    "Legal review of the new terms has no owner yet"
+  ],
+  "topics": [
+    "Launch timeline",
+    "Open work"
+  ]
+}
